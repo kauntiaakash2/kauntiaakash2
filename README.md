@@ -36,13 +36,13 @@
 <a href="https://github.com/kauntiaakash2/CodeFlowViz-2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/kauntiaakash2/CodeFlowViz-2.0?style=for-the-badge&amp;label=TOP%20STAR&amp;logo=github&amp;logoColor=000000&amp;labelColor=ffffff&amp;color=d9d9d9"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/kauntiaakash2/CodeFlowViz-2.0?style=for-the-badge&amp;label=TOP%20STAR&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=000000&amp;color=2b2b2b"><img alt="Top Starred Project" src="https://img.shields.io/github/stars/kauntiaakash2/CodeFlowViz-2.0?style=for-the-badge&amp;label=TOP%20STAR&amp;logo=github&amp;logoColor=000000&amp;labelColor=ffffff&amp;color=d9d9d9"></picture></a>
 </td>
 
-<td align="center">
+<!-- <td align="center">
 <a href="https://github.com/kauntiaakash2?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/followers/kauntiaakash2?style=for-the-badge&amp;label=FOLLOWERS&amp;logo=github&amp;logoColor=000000&amp;labelColor=ffffff&amp;color=d9d9d9"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/followers/kauntiaakash2?style=for-the-badge&amp;label=FOLLOWERS&amp;logo=github&amp;logoColor=ffffff&amp;labelColor=000000&amp;color=2b2b2b"><img alt="Followers" src="https://img.shields.io/github/followers/kauntiaakash2?style=for-the-badge&amp;label=FOLLOWERS&amp;logo=github&amp;logoColor=000000&amp;labelColor=ffffff&amp;color=d9d9d9"></picture></a>
 </td>
 
 <td align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-view-counter.vercel.app/api?username=kauntiaakash2&amp;base=2122&amp;label=VIEWS&amp;style=square&amp;layout=split&amp;labelBgColor=ffffff&amp;bgColor=d9d9d9&amp;labelColor=000000&amp;color=000000&amp;iconColor=000000"><source media="(prefers-color-scheme: light)" srcset="https://github-view-counter.vercel.app/api?username=kauntiaakash2&amp;base=2122&amp;label=VIEWS&amp;style=square&amp;layout=split&amp;labelBgColor=000000&amp;bgColor=2b2b2b&amp;labelColor=ffffff&amp;color=ffffff&amp;iconColor=ffffff"><img height="28" alt="Profile Views" src="https://github-view-counter.vercel.app/api?username=kauntiaakash2&amp;base=2122&amp;label=VIEWS&amp;style=square&amp;layout=split&amp;labelBgColor=ffffff&amp;bgColor=d9d9d9&amp;labelColor=000000&amp;color=000000&amp;iconColor=000000"></picture>
-</td>
+</td> -->
 </tr>
 </table>
 
